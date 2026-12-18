@@ -21,6 +21,13 @@ const links = {
   portfolioRepo: 'https://github.com/RifaatJalal/RifaatJalal.github.io',
 }
 
+// Contact channels (no phone number on the public site).
+const contactLinks = [
+  { id: 'email', label: 'Jalalrifaatpro2015@gmail.com', url: 'mailto:Jalalrifaatpro2015@gmail.com' },
+  { id: 'linkedin', label: 'linkedin.com/in/jalalrifaat', url: 'https://www.linkedin.com/in/jalalrifaat' },
+  { id: 'github', label: 'github.com/RifaatJalal', url: 'https://github.com/RifaatJalal' },
+]
+
 const content = {
   en: {
     nav: {
@@ -30,6 +37,7 @@ const content = {
         { id: 'experience', label: 'Experience' },
         { id: 'projects', label: 'Projects' },
         { id: 'education', label: 'Education' },
+        { id: 'contact', label: 'Contact' },
       ],
       switchTo: 'FR',
       switchLabel: 'Passer en français',
@@ -153,6 +161,23 @@ const content = {
         'Active member, Rotaract Club Agadir Founty',
       ],
     },
+    contact: {
+      heading: 'Contact',
+      intro:
+        "Have a project, a position or a question? Send me a message and I'll get back to you.",
+      directTitle: 'Or reach me directly',
+      links: contactLinks,
+      form: {
+        name: 'Name',
+        email: 'Email',
+        message: 'Message',
+        send: 'Send message',
+        sending: 'Sending…',
+        success: "Thank you! Your message has been sent. I'll reply as soon as possible.",
+        error: 'Sorry, the message could not be sent. Please try again or email me directly.',
+        subject: 'New message from your portfolio',
+      },
+    },
   },
   fr: {
     nav: {
@@ -162,6 +187,7 @@ const content = {
         { id: 'experience', label: 'Expérience' },
         { id: 'projects', label: 'Projets' },
         { id: 'education', label: 'Formation' },
+        { id: 'contact', label: 'Contact' },
       ],
       switchTo: 'EN',
       switchLabel: 'Switch to English',
@@ -284,6 +310,24 @@ const content = {
         'Président du club Enactus, ENSA Agadir',
         'Membre actif, Rotaract Club Agadir Founty',
       ],
+    },
+    contact: {
+      heading: 'Contact',
+      intro:
+        'Un projet, un poste ou une question ? Envoyez-moi un message et je vous répondrai rapidement.',
+      directTitle: 'Ou contactez-moi directement',
+      links: contactLinks,
+      form: {
+        name: 'Nom',
+        email: 'Email',
+        message: 'Message',
+        send: 'Envoyer le message',
+        sending: 'Envoi en cours…',
+        success: 'Merci ! Votre message a bien été envoyé. Je vous répondrai dès que possible.',
+        error:
+          "Désolé, le message n'a pas pu être envoyé. Réessayez ou écrivez-moi directement par email.",
+        subject: 'Nouveau message depuis votre portfolio',
+      },
     },
   },
 }
