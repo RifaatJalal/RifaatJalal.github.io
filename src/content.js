@@ -13,6 +13,12 @@ const skills = {
 const stacks = {
   insurance: ['Java', 'Spring Boot', 'Hibernate', 'Angular', 'TypeScript', 'MySQL', 'Azure DevOps', 'Jenkins'],
   tangerMed: ['Power BI', 'DAX', 'Data modeling'],
+  modelEditor: ['React', 'React-Flow', 'TypeScript', 'Express.js', 'Axios', 'Bootstrap', 'GitLab', 'JIRA'],
+  portfolio: ['React', 'Vite', 'CSS', 'GitHub Actions', 'GitHub Pages'],
+}
+
+const links = {
+  portfolioRepo: 'https://github.com/RifaatJalal/RifaatJalal.github.io',
 }
 
 const content = {
@@ -22,6 +28,7 @@ const content = {
         { id: 'about', label: 'About' },
         { id: 'skills', label: 'Skills' },
         { id: 'experience', label: 'Experience' },
+        { id: 'projects', label: 'Projects' },
       ],
       switchTo: 'FR',
       switchLabel: 'Passer en français',
@@ -88,6 +95,29 @@ const content = {
         },
       ],
     },
+    projects: {
+      heading: 'Projects',
+      codeLabel: 'View code',
+      items: [
+        {
+          id: 'model-editor',
+          title: 'Web data model editor',
+          context: 'Final-year project · 4D Maroc, Rabat · Feb – June 2021',
+          description:
+            'A web-based editor for the 4D platform that lets users visualize and edit complex database schemas dynamically, with tables and relations drawn as an interactive diagram.',
+          stack: stacks.modelEditor,
+        },
+        {
+          id: 'portfolio',
+          title: 'This portfolio',
+          context: 'Personal project · 2026',
+          description:
+            'The site you are on: a single-page React app with an EN/FR language switch, built with Vite and deployed to GitHub Pages through a GitHub Actions pipeline.',
+          stack: stacks.portfolio,
+          codeUrl: links.portfolioRepo,
+        },
+      ],
+    },
   },
   fr: {
     nav: {
@@ -95,6 +125,7 @@ const content = {
         { id: 'about', label: 'À propos' },
         { id: 'skills', label: 'Compétences' },
         { id: 'experience', label: 'Expérience' },
+        { id: 'projects', label: 'Projets' },
       ],
       switchTo: 'EN',
       switchLabel: 'Switch to English',
@@ -158,6 +189,29 @@ const content = {
             'Contrôle des livrables par rapport aux maquettes du client.',
           ],
           stack: stacks.tangerMed,
+        },
+      ],
+    },
+    projects: {
+      heading: 'Projets',
+      codeLabel: 'Voir le code',
+      items: [
+        {
+          id: 'model-editor',
+          title: 'Éditeur web de modèles de données',
+          context: "Projet de fin d'études · 4D Maroc, Rabat · févr. – juin 2021",
+          description:
+            'Un éditeur web pour la plateforme 4D qui permet de visualiser et de modifier dynamiquement des schémas de bases de données complexes, avec les tables et leurs relations affichées sous forme de diagramme interactif.',
+          stack: stacks.modelEditor,
+        },
+        {
+          id: 'portfolio',
+          title: 'Ce portfolio',
+          context: 'Projet personnel · 2026',
+          description:
+            "Le site que vous consultez : une application React monopage avec un choix de langue EN/FR, construite avec Vite et déployée sur GitHub Pages via un pipeline GitHub Actions.",
+          stack: stacks.portfolio,
+          codeUrl: links.portfolioRepo,
         },
       ],
     },
