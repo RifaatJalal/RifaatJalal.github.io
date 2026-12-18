@@ -15,6 +15,7 @@ function App() {
   useEffect(() => {
     localStorage.setItem('lang', lang)
     document.documentElement.lang = lang
+    document.title = content[lang].pageTitle
   }, [lang])
 
   const t = content[lang]

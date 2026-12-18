@@ -1,16 +1,38 @@
-# React + Vite
+# Jalal Rifaat – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Jalal Rifaat**, experienced full-stack developer (Java / Spring Boot / Angular) based in Casablanca, Morocco.
 
-Currently, two official plugins are available:
+**Live site:** https://rifaatjalal.github.io/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Single-page site: About, Skills, Experience, Projects, Education, Contact
+- English / French language switch, remembered between visits
+- Light and dark theme, following the system setting
+- Responsive layout with a burger menu on small screens
+- Contact form that sends email through [Web3Forms](https://web3forms.com)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+React · Vite · plain CSS · GitHub Actions · GitHub Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+```bash
+npm install
+npm run dev      # start the dev server on http://localhost:5173
+npm run build    # production build in dist/
+npm run lint     # ESLint
+```
+
+## Project structure
+
+```
+src/
+  content.js        all site text, in English and French
+  config.js         Web3Forms public access key
+  App.jsx           language state and page layout
+  components/       one component + CSS file per section
+public/
+  cv/               downloadable CVs (EN / FR)
+```

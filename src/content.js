@@ -30,6 +30,7 @@ const contactLinks = [
 
 const content = {
   en: {
+    pageTitle: 'Jalal Rifaat – Full-Stack Developer (Java / Spring Boot / Angular)',
     nav: {
       links: [
         { id: 'about', label: 'About' },
@@ -182,6 +183,7 @@ const content = {
     },
   },
   fr: {
+    pageTitle: 'Jalal Rifaat – Développeur Full-Stack (Java / Spring Boot / Angular)',
     nav: {
       links: [
         { id: 'about', label: 'À propos' },
