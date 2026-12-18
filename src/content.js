@@ -29,6 +29,7 @@ const content = {
         { id: 'skills', label: 'Skills' },
         { id: 'experience', label: 'Experience' },
         { id: 'projects', label: 'Projects' },
+        { id: 'education', label: 'Education' },
       ],
       switchTo: 'FR',
       switchLabel: 'Passer en français',
@@ -118,6 +119,40 @@ const content = {
         },
       ],
     },
+    education: {
+      heading: 'Education',
+      degrees: [
+        {
+          id: 'engineering',
+          title: 'Engineering Degree in Computer Science',
+          school: 'National School of Applied Sciences (ENSA), Agadir',
+          period: '2017 – 2021',
+        },
+        {
+          id: 'prep',
+          title: 'Integrated Preparatory Classes',
+          school: 'National School of Applied Sciences (ENSA), Safi',
+          period: '2015 – 2017',
+        },
+        {
+          id: 'bac',
+          title: 'Baccalaureate in Physical Sciences',
+          school: 'Omar El Kheyam High School, Agadir',
+          period: '2015',
+        },
+      ],
+      languagesTitle: 'Languages',
+      languages: [
+        { name: 'Arabic', level: 'Native' },
+        { name: 'French', level: 'Fluent' },
+        { name: 'English', level: 'Fluent' },
+      ],
+      volunteeringTitle: 'Volunteering',
+      volunteering: [
+        'President of the Enactus club, ENSA Agadir',
+        'Active member, Rotaract Club Agadir Founty',
+      ],
+    },
   },
   fr: {
     nav: {
@@ -126,6 +161,7 @@ const content = {
         { id: 'skills', label: 'Compétences' },
         { id: 'experience', label: 'Expérience' },
         { id: 'projects', label: 'Projets' },
+        { id: 'education', label: 'Formation' },
       ],
       switchTo: 'EN',
       switchLabel: 'Switch to English',
@@ -213,6 +249,40 @@ const content = {
           stack: stacks.portfolio,
           codeUrl: links.portfolioRepo,
         },
+      ],
+    },
+    education: {
+      heading: 'Formation',
+      degrees: [
+        {
+          id: 'engineering',
+          title: "Diplôme d'ingénieur en informatique",
+          school: 'École Nationale des Sciences Appliquées (ENSA), Agadir',
+          period: '2017 – 2021',
+        },
+        {
+          id: 'prep',
+          title: 'Classes préparatoires intégrées',
+          school: 'École Nationale des Sciences Appliquées (ENSA), Safi',
+          period: '2015 – 2017',
+        },
+        {
+          id: 'bac',
+          title: 'Baccalauréat Sciences Physiques',
+          school: 'Lycée Omar El Kheyam, Agadir',
+          period: '2015',
+        },
+      ],
+      languagesTitle: 'Langues',
+      languages: [
+        { name: 'Arabe', level: 'Langue maternelle' },
+        { name: 'Français', level: 'Courant' },
+        { name: 'Anglais', level: 'Courant' },
+      ],
+      volunteeringTitle: 'Engagement associatif',
+      volunteering: [
+        'Président du club Enactus, ENSA Agadir',
+        'Membre actif, Rotaract Club Agadir Founty',
       ],
     },
   },

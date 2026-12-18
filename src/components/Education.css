@@ -1,0 +1,68 @@
+.degrees {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+}
+
+.degree {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.degree:first-child {
+  padding-top: 0;
+}
+
+.degree-title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.degree-school {
+  margin: 0.15rem 0 0;
+  color: var(--color-muted);
+}
+
+.degree-period {
+  color: var(--color-accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.education-extras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
+
+.education-card {
+  padding: 1.25rem 1.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.education-card-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.education-card-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.education-card-list li + li {
+  margin-top: 0.35rem;
+}
+
+.education-card-list strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
