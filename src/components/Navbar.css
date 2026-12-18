@@ -20,6 +20,12 @@
   text-decoration: none;
 }
 
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
 .navbar-links {
   display: flex;
   align-items: center;
@@ -50,4 +56,79 @@
 .lang-toggle:hover {
   border-color: var(--color-accent);
   color: var(--color-accent);
+}
+
+/* Burger button: hidden on large screens */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--color-text);
+  transition: transform 0.25s, opacity 0.25s;
+}
+
+/* The three lines turn into an X when the menu is open */
+.burger.is-open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.burger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.is-open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Small screens: links move into a drop-down panel under the bar */
+@media (max-width: 860px) {
+  .navbar-actions {
+    gap: 0.75rem;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.5rem 1.5rem 1rem;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 12px 24px -12px rgb(0 0 0 / 0.25);
+  }
+
+  .navbar-links.is-open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    padding: 0.75rem 0;
+    font-size: 1.05rem;
+  }
+
+  .navbar-links a + a {
+    border-top: 1px solid var(--color-border);
+  }
 }

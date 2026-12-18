@@ -41,6 +41,8 @@ const content = {
       ],
       switchTo: 'FR',
       switchLabel: 'Passer en français',
+      openMenu: 'Open menu',
+      closeMenu: 'Close menu',
     },
     hero: {
       greeting: "Hi, I'm",
@@ -191,6 +193,8 @@ const content = {
       ],
       switchTo: 'EN',
       switchLabel: 'Switch to English',
+      openMenu: 'Ouvrir le menu',
+      closeMenu: 'Fermer le menu',
     },
     hero: {
       greeting: 'Bonjour, je suis',
