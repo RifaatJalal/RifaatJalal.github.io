@@ -1,0 +1,87 @@
+.experience-company {
+  margin-bottom: 2rem;
+}
+
+.experience-company-name {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.experience-company-meta {
+  margin: 0.25rem 0 0;
+  color: var(--color-muted);
+}
+
+/* The vertical line of the timeline */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.75rem;
+  border-left: 2px solid var(--color-border);
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2.5rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* The dot on the line for each entry */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: calc(-1.75rem - 7px);
+  top: 0.45rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 4px var(--color-bg);
+}
+
+.timeline-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.timeline-title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.timeline-period {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.timeline-role {
+  margin: 0.15rem 0 0.75rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.timeline-points {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.timeline-points li + li {
+  margin-top: 0.35rem;
+}
+
+.timeline-stack {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
